@@ -19,11 +19,11 @@ export default function Footer() {
           {/* Brand summary */}
           <div className="max-w-sm">
             <Link to="/" className="inline-flex items-center gap-3">
-              <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-white shadow-sm">
+              <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-white p-0.5 shadow-sm">
                 <img
                   src="/images/four-laban-logo.jpg"
                   alt="Four Laban logo"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-contain"
                 />
               </span>
               <div>

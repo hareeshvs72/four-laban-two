@@ -178,11 +178,11 @@ export default function StoreLocationSection() {
             {/* Floating minimal map pin card */}
             <div className="pointer-events-none absolute bottom-5 left-5 right-5 flex justify-start sm:right-auto">
               <div className="pointer-events-auto flex items-center gap-3 rounded-full border border-slate-200/80 bg-white/90 px-4 py-2.5 shadow-card backdrop-blur-md">
-                <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-white">
+                <span className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-white p-0.5">
                   <img
                     src="/images/four-laban-logo.jpg"
                     alt="Four Laban"
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-contain"
                   />
                 </span>
                 <div className="pr-1">

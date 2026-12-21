@@ -87,7 +87,7 @@ export default function Navbar() {
           onClick={handleLinkClick}
           className="group flex items-center gap-3 rounded-full pr-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-blue"
         >
-          <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-brand-blue shadow-sm transition-transform duration-300 group-hover:scale-105">
+          <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full border border-slate-200/80 bg-white p-0.5 shadow-sm transition-transform duration-300 group-hover:scale-105">
             {logoFailed ? (
               <BrandLogoFallback />
             ) : (
@@ -95,7 +95,7 @@ export default function Navbar() {
                 src={logoImage}
                 alt="Four Laban logo"
                 onError={() => setLogoFailed(true)}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain"
               />
             )}
           </span>
